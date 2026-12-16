@@ -16,23 +16,13 @@ The default example reaches *pear tree* in six actions. A budget of three stops 
 
 ## Control cycle
 
-```mermaid
-flowchart TD
-    A[Scored tokens] --> B[Versioned blackboard]
-    B --> C[Lexical, composition and context specialists]
-    C --> D[Bind supports and predict outputs]
-    D --> E[Drop stale actions and choose focus]
-    E --> F{Goal, exhaustion or budget?}
-    F -->|Yes| G[Return status and trace]
-    F -->|No| H[Execute highest rated action]
-    H --> B
-```
+![Specialists propose blackboard actions until the goal, exhaustion or the budget ends the search.](docs/architecture.svg)
 
 A span includes its start and excludes its end. Each label has its own version history through its supporting hypotheses. Revising a score invalidates work that depends on an older version, even through intervening phrases. Repeated triggers with identical supports produce a single action.
 
 The controller focuses on the token span with the smallest gap between its two best readings. Each cycle re-rates eligible actions using predicted confidence times span length divided by cost, doubled for overlap with focus. Ties fall to a stable ordering of source, output and support identifiers.
 
-Adjacent words produce a phrase with the product of their confidence scores. A small collocation table supplies context reliability *r*. Context combines it with phrase confidence *p* as `1 - (1 - p) * (1 - r)`. These scores and example rules are local heuristics. They illustrate how control affects interpretation without claiming calibrated probabilities.
+Adjacent words produce a phrase with the product of their confidence scores. A small collocation table supplies context reliability $`r`$. Context combines it with phrase confidence $`p`$ as $`1 - (1-p)(1-r)`$. These scores and example rules are local heuristics. They illustrate how control affects interpretation without claiming calibrated probabilities.
 
 ## Code map
 
