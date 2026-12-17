@@ -1,51 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="666" viewBox="0 0 960 666" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="836" viewBox="0 0 960 836" role="img" aria-labelledby="title description">
   <title id="title">Specialists propose blackboard actions until the goal, exhaustion or the budget ends the search.</title>
   <desc id="description">Lexical, composition and context specialists use the same versioned blackboard. Bind their proposed actions to supporting evidence, discard stale proposals and rank the rest. Execute the best action and update the blackboard. Return the trace when the goal is met, no moves remain or the budget runs out.</desc>
-  <defs>
-    <style>
-      svg { --bg:#f8fafc; --frame:#cbd8e6; --fg:#152d48; --sub:#3b536b; --line:#59708b; --card:#fff; --end:#152d48; --on:#fff }
-      .green {color:#00786d} .blue {color:#2a5bc0} .amber {color:#b64d18} .violet {color:#6b51b8}
-      .neutral {color:var(--line)} .ink {color:var(--end)}
-      .page {fill:var(--bg)} .outline {stroke:var(--frame);stroke-width:2}
-      .line,.glyph {fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:3}
-      .return {stroke-dasharray:7 7}
-      .box {fill:var(--card);stroke:currentColor;stroke-opacity:.48;stroke-width:1.8}
-      .well {fill:currentColor;fill-opacity:.1}
-      text {font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-weight:650;fill:var(--fg)}
-      .main,.title,.mini {letter-spacing:-.3px} .body {font-weight:400;fill:var(--sub)}
-      .tag,.mini {fill:currentColor} .ink .box {fill:var(--end);stroke:none}
-      .ink text {fill:var(--on)} .ink .well {fill:var(--on);fill-opacity:.13} .ink use {color:var(--on)}
-      @media (prefers-color-scheme:dark) {
-        svg {--bg:#101b2a; --frame:#334960; --fg:#f1f5fc; --sub:#c0cfe2; --line:#abbfd7; --card:#1a2b41; --end:#dceaff; --on:#10213a}
-        .green {color:#5ddccb} .blue {color:#94bbff} .amber {color:#ffaf7c} .violet {color:#c2affe}
-      }
-    </style>
-    <g id="db" class="glyph"><ellipse cx="24" cy="10" rx="17" ry="6"/><path d="M7 10v28c0 8 34 8 34 0V10M7 24c0 8 34 8 34 0"/></g>
-    <g id="search" class="glyph"><circle cx="20" cy="20" r="15"/><path d="M31 31l13 13M13 21l4 4 10-11"/></g>
-    <g id="join" class="glyph"><circle cx="10" cy="8" r="5"/><circle cx="24" cy="40" r="5"/><circle cx="38" cy="8" r="5"/><path d="M10 13c0 12 14 7 14 22m14-22c0 12-14 7-14 22"/></g>
-    <g id="graph" class="glyph"><path d="m12 13 13 11-14 12m14-12 11-15M25 24l12 11"/><circle cx="10" cy="11" r="6"/><circle cx="25" cy="24" r="6"/><circle cx="38" cy="8" r="5"/><circle cx="9" cy="38" r="5"/><circle cx="39" cy="37" r="6"/></g>
-    <g id="list" class="glyph"><path d="m4 10 4 4 7-8m5 4h24M4 24l4 4 7-8m5 4h24M4 38l4 4 7-8m5 4h24"/></g>
-    <g id="gauge" class="glyph"><path d="M5 35a20 20 0 1 1 38 0H5ZM9 22l4 2m4-12 2 4m12-4-2 4m10 6-4 2M24 30l7-11"/><circle cx="24" cy="30" r="3"/></g>
-    <g id="play" class="glyph"><circle cx="24" cy="24" r="20"/><path d="M19 14v20l15-10z"/></g>
-    <g id="check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
-  </defs>
-  <rect class="page outline" x="1" y="1" width="958" height="664" rx="24"/>
-  <g class="green"><path d="M480 115V124q0 10 -10 10H214q-10 0 -10 10V149" class="line"/><path d="M198 145h12l-6 10Z" fill="currentColor"/></g>
-  <g class="blue"><path d="M480 115V149" class="line"/><path d="M474 145h12l-6 10Z" fill="currentColor"/></g>
-  <g class="violet"><path d="M480 115V124q0 10 10 10H746q10 0 10 10V149" class="line"/><path d="M750 145h12l-6 10Z" fill="currentColor"/></g>
-  <g class="green"><path d="M204 265V274q0 10 10 10H470q10 0 10 10V299" class="line"/><path d="M474 295h12l-6 10Z" fill="currentColor"/></g>
-  <g class="blue"><path d="M480 265V299" class="line"/><path d="M474 295h12l-6 10Z" fill="currentColor"/></g>
-  <g class="violet"><path d="M756 265V274q0 10 -10 10H490q-10 0 -10 10V299" class="line"/><path d="M474 295h12l-6 10Z" fill="currentColor"/></g>
-  <g class="neutral"><path d="M480 397V431" class="line"/><path d="M474 427h12l-6 10Z" fill="currentColor"/></g>
-  <g class="green"><path d="M480 509V518q0 10 -10 10H278q-10 0 -10 10V543" class="line"/><path d="M262 539h12l-6 10Z" fill="currentColor"/></g>
-  <g class="green"><path d="M480 509V518q0 10 10 10H682q10 0 10 10V543" class="line"/><path d="M686 539h12l-6 10Z" fill="currentColor"/></g>
-  <g class="green"><path d="M70 596H48q-15 0 -15 -15V85q0 -15 15 -15H152" class="line return"/><path d="M148 64v12l11 -6Z" fill="currentColor"/><g transform="translate(33 333) rotate(-90)"><rect class="page" x="-90.6" y="-14" width="181.2" height="28" rx="10"/><text x="0" y="6" class="tag" font-size="17" >Update blackboard</text></g></g>
-  <g class="ink"><rect class="box" x="162" y="26" width="636" height="88" rx="34"/><circle class="well" cx="208" cy="70" r="27"/><use xlink:href="#db" transform="translate(191 53) scale(0.71)"/><text x="511" y="66" class="main" font-size="25" >Read the versioned blackboard</text><text x="511" y="92" class="body" font-size="19" >Start with the scored tokens.</text></g>
-  <g class="green"><rect class="box" x="75" y="158" width="258" height="106" rx="16"/><use xlink:href="#search" transform="translate(186 172) scale(0.75)"/><text x="204" y="239" class="mini" font-size="21" >Lexical specialist</text></g>
-  <g class="blue"><rect class="box" x="351" y="158" width="258" height="106" rx="16"/><use xlink:href="#join" transform="translate(462 172) scale(0.75)"/><text x="480" y="239" class="mini" font-size="21" >Composition</text></g>
-  <g class="violet"><rect class="box" x="627" y="158" width="258" height="106" rx="16"/><use xlink:href="#graph" transform="translate(738 172) scale(0.75)"/><text x="756" y="239" class="mini" font-size="21" >Context specialist</text></g>
-  <g class="violet"><rect class="box" x="128" y="308" width="704" height="88" rx="16"/><circle class="well" cx="174" cy="352" r="27"/><use xlink:href="#list" transform="translate(157 335) scale(0.71)"/><text x="511" y="348" class="title" font-size="23" >Bind support and predict outputs</text><text x="511" y="374" class="body" font-size="19" >Remove stale actions and rank the remaining proposals.</text></g>
-  <g class="blue"><rect class="box" x="128" y="440" width="704" height="68" rx="16"/><circle class="well" cx="174" cy="474" r="27"/><use xlink:href="#gauge" transform="translate(157 457) scale(0.71)"/><text x="511" y="482" class="title" font-size="23" >Check the goal and remaining work</text></g>
-  <g class="green"><rect class="box" x="72" y="552" width="392" height="88" rx="16"/><circle class="well" cx="118" cy="596" r="27"/><use xlink:href="#play" transform="translate(101 579) scale(0.71)"/><text x="299" y="592" class="title" font-size="23" >Continue</text><text x="299" y="618" class="body" font-size="18.3" >Execute the highest-rated action.</text></g>
-  <g class="green"><rect class="box" x="496" y="552" width="392" height="88" rx="16"/><circle class="well" cx="542" cy="596" r="27"/><use xlink:href="#check" transform="translate(525 579) scale(0.71)"/><text x="723" y="592" class="title" font-size="23" >Stop</text><text x="723" y="618" class="body" font-size="19" >Return the status and trace.</text></g>
+  <style>
+    text { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; text-anchor: middle; fill: #f1f5fc; font-weight: 700; letter-spacing: -.3px; }
+    .hero { fill: currentColor; font-weight: 700; letter-spacing: -.6px; }
+    .detail { fill: #c0cfe2; font-weight: 400; letter-spacing: 0; }
+    .inverse { fill: #10213a; }
+    .label { fill: currentColor; font-weight: 600; letter-spacing: 0; }
+    .line,.glyph { fill: none; stroke: currentColor; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+    .return { stroke-dasharray: 8 8; }
+    .inverse.detail { fill: #253c59; }
+    .page { fill: #101b2a; } .tag {fill: currentColor;}
+  </style>
+  <rect x="1" y="1" width="958" height="834" rx="24" fill="#101b2a" stroke="#304157" stroke-width="2"/>
+  <g color="#57e0cb"><path d="M480 115V124q0 10 -10 10H214q-10 0 -10 10V149" class="line"/><path d="M198 145h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#8eb5ff"><path d="M480 115V149" class="line"/><path d="M474 145h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#8eb5ff"><path d="M480 115V124q0 10 10 10H746q10 0 10 10V149" class="line"/><path d="M750 145h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#57e0cb"><path d="M204 350V359q0 10 10 10H470q10 0 10 10V384" class="line"/><path d="M474 380h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#8eb5ff"><path d="M480 350V384" class="line"/><path d="M474 380h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#8eb5ff"><path d="M756 350V359q0 10 -10 10H490q-10 0 -10 10V384" class="line"/><path d="M474 380h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#c1d4ea"><path d="M480 482V516" class="line"/><path d="M474 512h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#57e0cb"><path d="M480 594V603q0 10 -10 10H278q-10 0 -10 10V628" class="line"/><path d="M262 624h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#57e0cb"><path d="M480 594V603q0 10 10 10H682q10 0 10 10V628" class="line"/><path d="M686 624h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#ffad79"><path d="M70 723.5H48q-15 0 -15 -15V85q0 -15 15 -15H152" class="line return"/><path d="M148 64v12l11 -6Z" fill="currentColor"/><g transform="translate(33 418) rotate(-90)"><rect class="page" x="-90.6" y="-14" width="181.2" height="28" rx="10"/><text x="0" y="6" class="tag" font-size="17">Update blackboard</text></g></g>
+  <g color="#dae8fa"><rect x="162" y="26" width="636" height="88" rx="44" fill="#dae8fa" stroke="#dae8fa" stroke-width="1.7"/><g transform="translate(189 51) scale(0.950)" stroke="#12b69e" fill="none" stroke-linecap="round" stroke-width="3.7"><path d="M3 16v8m7-15v22m7-27v32m7-23v14m7-20v26m7-18v10"/></g><text x="518" y="66" class="inverse" font-size="25.7">Read the versioned blackboard</text><text x="518" y="92" class="inverse detail" font-size="19.4">Start with the scored tokens.</text></g>
+  <g color="#57e0cb"><g transform="translate(85 247.33) scale(0.9917)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="4" width="66" height="14" rx="3" fill="currentColor" fill-opacity=".23"/><path d="M16 9h17" stroke-width="1.7" opacity="0.75"/><path d="M16 13h37" stroke-width="1.7" opacity="0.55"/><path d="M54 9h13" stroke-width="1.7" opacity="0.65"/><path d="M92 11h134" stroke-width="7" opacity="0.14"/><path d="M92 11h132" stroke-width="7" opacity="1"/><rect x="9" y="23" width="66" height="14" rx="3" fill="currentColor" fill-opacity=".23"/><path d="M16 28h29" stroke-width="1.7" opacity="0.75"/><path d="M16 32h33" stroke-width="1.7" opacity="0.55"/><path d="M54 28h13" stroke-width="1.7" opacity="0.65"/><path d="M92 30h134" stroke-width="7" opacity="0.14"/><path d="M92 30h105" stroke-width="7" opacity="1"/><rect x="9" y="42" width="66" height="14" rx="3" fill="currentColor" fill-opacity=".08" stroke-opacity=".35"/><path d="M16 47h17" stroke-width="1.7" opacity="0.75"/><path d="M16 51h29" stroke-width="1.7" opacity="0.55"/><path d="M54 47h13" stroke-width="1.7" opacity="0.65"/><path d="M92 49h134" stroke-width="7" opacity="0.14"/><path d="M92 49h76" stroke-width="7" opacity="0.52"/><rect x="9" y="61" width="66" height="14" rx="3" fill="currentColor" fill-opacity=".08" stroke-opacity=".35"/><path d="M16 66h29" stroke-width="1.7" opacity="0.75"/><path d="M16 70h25" stroke-width="1.7" opacity="0.55"/><path d="M54 66h13" stroke-width="1.7" opacity="0.65"/><path d="M92 68h134" stroke-width="7" opacity="0.14"/><path d="M92 68h43" stroke-width="7" opacity="0.52"/></g></g><text x="204" y="206" class="hero" font-size="24">Lexical specialist</text></g>
+  <g color="#8eb5ff"><g transform="translate(361 247.33) scale(0.9917)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14H73C99 14 95 40 126 40H220" stroke="#57e0cb" stroke-width="7"/><path d="M14 66H73C99 66 95 40 126 40" stroke="#8eb5ff" stroke-width="7"/><circle cx="126" cy="40" r="10" fill="#101b2a"/><circle cx="126" cy="40" r="5" fill="currentColor" stroke="none"/><path d="M210 29L222 40 210 51" stroke-width="5"/></g></g><text x="480" y="206" class="hero" font-size="24">Composition</text></g>
+  <g color="#8eb5ff"><g transform="translate(637 247.33) scale(0.9917)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="25" y="6" width="166" height="47" rx="6" fill="#101b2a"/><rect x="37" y="16" width="166" height="47" rx="6" fill="#101b2a"/><rect x="49" y="26" width="166" height="47" rx="6" fill="#101b2a"/><path d="M65 39h69" stroke-width="3" opacity="1.0"/><path d="M65 49h107" stroke-width="3" opacity="0.8"/><path d="M65 59h92" stroke-width="3" opacity="0.6"/><circle cx="194" cy="41" r="6" fill="#101b2a"/></g></g><text x="756" y="206" class="hero" font-size="24">Context specialist</text></g>
+  <g color="#c1d4ea"><rect x="128" y="393" width="704" height="88" rx="15" fill="#203249" stroke="#849db9" stroke-width="1.7"/><g transform="translate(146 421.67) scale(0.3833)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="83" y="5" width="74" height="70" rx="10" fill="currentColor" fill-opacity=".08" stroke-opacity=".35"/><rect x="96" y="17" width="48" height="46" rx="6" fill="currentColor" fill-opacity=".1"/><path d="M31 19H83M157 19h52" stroke-opacity=".45"/><circle cx="31" cy="19" r="4" fill="currentColor" stroke="none"/><circle cx="209" cy="19" r="4" fill="currentColor" stroke="none"/><path d="M51 33H83M157 33h32" stroke-opacity=".45"/><circle cx="51" cy="33" r="4" fill="currentColor" stroke="none"/><circle cx="189" cy="33" r="4" fill="currentColor" stroke="none"/><path d="M31 47H83M157 47h52" stroke-opacity=".45"/><circle cx="31" cy="47" r="4" fill="currentColor" stroke="none"/><circle cx="209" cy="47" r="4" fill="currentColor" stroke="none"/><path d="M51 61H83M157 61h32" stroke-opacity=".45"/><circle cx="51" cy="61" r="4" fill="currentColor" stroke="none"/><circle cx="189" cy="61" r="4" fill="currentColor" stroke="none"/><path d="M104 43h9l6-15 6 24 6-12h6" stroke-width="2.5"/></g></g><text x="521" y="433" class="main" font-size="23.7">Bind support and predict outputs</text><text x="521" y="459" class="detail" font-size="19.4">Remove stale actions and rank the remaining proposals.</text></g>
+  <g color="#8eb5ff"><rect x="128" y="525" width="704" height="68" rx="15" fill="#192e50" stroke="#466a9d" stroke-width="1.7"/><text x="480" y="567" class="main" font-size="23.7">Check the goal and remaining work</text></g>
+  <g color="#57e0cb"><g transform="translate(133 718) scale(1.1250)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M43 41Q43 10 74 10H161M146 2l15 8-15 8M197 39Q197 70 166 70H79M94 62L79 70l15 8" stroke-width="3"/><circle cx="43" cy="40" r="10" fill="#101b2a"/><circle cx="197" cy="40" r="10" fill="#101b2a"/><circle cx="97" cy="40" r="5" fill="currentColor" stroke="none"/><circle cx="120" cy="40" r="5" fill="currentColor" stroke="none"/><circle cx="143" cy="40" r="5" fill="currentColor" stroke="none"/></g></g><text x="268" y="673" class="hero" font-size="26">Continue</text><text x="268" y="699" class="detail" font-size="18.7">Execute the highest-rated action.</text></g>
+  <g color="#8eb5ff"><g transform="translate(557 718) scale(1.1250)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 40H228" stroke-opacity=".45"/><circle cx="34" cy="40" r="18" fill="#101b2a"/><path d="M26 40l6 6 11-13" stroke-width="3"/><circle cx="120" cy="40" r="18" fill="#101b2a"/><path d="M112 40l6 6 11-13" stroke-width="3"/><circle cx="206" cy="40" r="18" fill="#101b2a"/><path d="M198 40l6 6 11-13" stroke-width="3"/></g></g><text x="692" y="673" class="hero" font-size="26">Stop</text><text x="692" y="699" class="detail" font-size="19.4">Return the status and trace.</text></g>
 </svg>
